@@ -1,0 +1,55 @@
+{
+  "name": "api-integration-dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "autoprefixer": "^10.4.24",
+    "baseline-browser-mapping": "^2.10.0",
+    "browserslist": "^4.28.1",
+    "caniuse-lite": "^1.0.30001774",
+    "client-only": "^0.0.1",
+    "clsx": "^2.1.1",
+    "csstype": "^3.2.3",
+    "detect-libc": "^2.1.2",
+    "electron-to-chromium": "^1.5.302",
+    "escalade": "^3.2.0",
+    "fraction.js": "^5.3.4",
+    "lucide-react": "^0.575.0",
+    "nanoid": "^3.3.11",
+    "next": "^16.1.6",
+    "node-releases": "^2.0.27",
+    "picocolors": "^1.1.1",
+    "postcss": "^8.5.6",
+    "postcss-value-parser": "^4.2.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "scheduler": "^0.27.0",
+    "semver": "^7.7.4",
+    "sharp": "^0.34.5",
+    "source-map-js": "^1.2.1",
+    "styled-jsx": "^5.1.6",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss": "^4.2.1",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3",
+    "undici-types": "^7.18.2",
+    "update-browserslist-db": "^1.2.3"
+  },
+  "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lareciyo/api-integration-dashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Lareciyo/api-integration-dashboard/issues"
+  },
+  "homepage": "https://github.com/Lareciyo/api-integration-dashboard#readme"
+}
