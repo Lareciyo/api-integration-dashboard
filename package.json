@@ -4,7 +4,6 @@
   "description": "",
   "main": "index.js",
   "dependencies": {
-    "autoprefixer": "^10.4.24",
     "baseline-browser-mapping": "^2.10.0",
     "browserslist": "^4.28.1",
     "caniuse-lite": "^1.0.30001774",
@@ -20,7 +19,6 @@
     "next": "^16.1.6",
     "node-releases": "^2.0.27",
     "picocolors": "^1.1.1",
-    "postcss": "^8.5.6",
     "postcss-value-parser": "^4.2.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
@@ -30,17 +28,16 @@
     "source-map-js": "^1.2.1",
     "styled-jsx": "^5.1.6",
     "tailwind-merge": "^3.5.0",
-    "tailwindcss": "^4.2.1",
     "tslib": "^2.8.1",
     "typescript": "^5.9.3",
     "undici-types": "^7.18.2",
     "update-browserslist-db": "^1.2.3"
   },
   "scripts": {
-  "dev": "next dev",
-  "build": "next build",
-  "start": "next start"
-},
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Lareciyo/api-integration-dashboard.git"
@@ -51,5 +48,12 @@
   "bugs": {
     "url": "https://github.com/Lareciyo/api-integration-dashboard/issues"
   },
-  "homepage": "https://github.com/Lareciyo/api-integration-dashboard#readme"
+  "homepage": "https://github.com/Lareciyo/api-integration-dashboard#readme",
+  "devDependencies": {
+    "@types/node": "25.3.0",
+    "@types/react": "19.2.14",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.2.1"
+  }
 }
